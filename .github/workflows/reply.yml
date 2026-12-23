@@ -1,0 +1,49 @@
+name: query-replies
+# Manual only. dump: saves query pages' forms. post: posts replies.json (replies Kunal approved).
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "dump or post", required: true, default: "dump" }
+      arg: { description: "dump: query numbers (2839,2840); post: replies.json", required: true }
+      find: { description: "dump: words to look up in the answer key, split by |", required: false, default: "" }
+concurrency: checker
+permissions:
+  contents: read
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checked sheets from the last checker run (artifact storage may be full)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            keys
+            work
+            output
+          key: checker-data-none
+          restore-keys: checker-data-
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pymupdf
+      - name: Unlock private files
+        env: { DATA_KEY: "${{ secrets.DATA_KEY }}" }
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:DATA_KEY -in private.tar.gz.enc | tar xz
+      - env:
+          PORTAL_EMAIL: ${{ secrets.PORTAL_EMAIL }}
+          PORTAL_PASSWORD: ${{ secrets.PORTAL_PASSWORD }}
+        run: python reply.py ${{ inputs.mode }} ${{ inputs.arg }} "${{ inputs.find }}" > reply.log 2>&1; rc=$?; echo "exit $rc"; exit $rc
+      - name: Encrypt outputs
+        if: always()
+        env: { DATA_KEY: "${{ secrets.DATA_KEY }}" }
+        run: |
+          tar czf - reply.log work/query_*.html work/reply_*.html work/export 2>/dev/null | \
+            openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:DATA_KEY -out reply.tar.gz.enc || true
+      - if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: reply-${{ github.run_id }}
+          path: reply.tar.gz.enc
+          retention-days: 7

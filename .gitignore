@@ -1,0 +1,17 @@
+.env
+work/
+keys/
+output/
+costs.csv
+run.log
+node_modules/
+__pycache__/
+replies_*.json
+replies/
+examples/
+key_fixes.json
+run.log
+reply.log
+*.pdf
+oracle-setup.sh
+stdout.log

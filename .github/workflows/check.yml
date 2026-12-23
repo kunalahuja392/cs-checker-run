@@ -1,0 +1,112 @@
+# Runs the checker every 2 hours on GitHub's servers - no laptop or phone needed.
+# Repo is PUBLIC: student data lives only in private.tar.gz.enc (DATA_KEY secret), the Actions cache and encrypted artifacts. Logs show no names. Add these in Settings -> Secrets and variables -> Actions:
+#   PORTAL_EMAIL, PORTAL_PASSWORD, GEMINI_API_KEY, ANTHROPIC_API_KEY, SMTP_PASS (App Password of kunalahuja392@gmail.com)
+# Optional variables: AUTO_UPLOAD (0 = test, 1 = upload), MAIL_TO, SMTP_HOST
+# AUTO_UPLOAD = 1 since 14 Dec 2026 (checked PDFs also emailed until 29 Dec).
+name: chartered-studies-checker
+on:
+  schedule:
+    # fixed daily times (the schedule that did fire in this repo used this form)
+    - cron: "17 0 * * *"
+    - cron: "17 2 * * *"
+    - cron: "17 4 * * *"
+    - cron: "17 6 * * *"
+    - cron: "17 8 * * *"
+    - cron: "17 10 * * *"
+    - cron: "17 12 * * *"
+    - cron: "17 14 * * *"
+    - cron: "17 16 * * *"
+    - cron: "17 18 * * *"
+    - cron: "17 20 * * *"
+    - cron: "17 22 * * *"
+  workflow_dispatch:             # "Run workflow" button for a manual run
+    inputs:
+      only:
+        description: "Test sheets now, e.g. 32859 or 32859,32849 (blank = normal run)"
+        required: false
+        default: ""
+      effort:
+        description: "Opus thinking effort for this run (low / medium / high)"
+        required: false
+        default: "low"
+concurrency: checker             # never two runs at once
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: pip install -r requirements.txt && npm install --no-audit --no-fund
+      - name: Unlock private files (keys fixes, examples, replies)
+        env: { DATA_KEY: "${{ secrets.DATA_KEY }}" }
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:DATA_KEY -in private.tar.gz.enc | tar xz
+      - name: Restore rubrics, transcripts and outputs from earlier runs
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            keys
+            work
+            output
+            costs.csv
+          key: checker-data-${{ github.run_id }}
+          restore-keys: checker-data-
+      - name: Check papers
+        env:
+          PORTAL_EMAIL: ${{ secrets.PORTAL_EMAIL }}
+          PORTAL_PASSWORD: ${{ secrets.PORTAL_PASSWORD }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AUTO_UPLOAD: ${{ vars.AUTO_UPLOAD }}
+          MARK_EFFORT: ${{ inputs.effort || 'low' }}
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ vars.MAIL_TO }}
+        # output goes to run.log only (public repo: no names in the visible log)
+        run: |
+          set +e
+          python run.py ${{ inputs.only && format('--only {0}', inputs.only) || '' }} > stdout.log 2>&1
+          rc=$?
+          echo "checker finished, exit code $rc, $(grep -c 'run: CS' run.log) sheet(s) checked (details emailed to Kunal)"
+          exit $rc
+      - name: Save data for the next run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            keys
+            work
+            output
+            costs.csv
+          key: checker-data-${{ github.run_id }}
+      - name: Pick this run's PDFs only
+        if: always()
+        run: mkdir -p run_out && find output -name "*.pdf" -mmin -100 -exec cp {} run_out/ \; || true
+      - name: Encrypt this run's PDFs and log
+        if: always()
+        env: { DATA_KEY: "${{ secrets.DATA_KEY }}" }
+        run: |
+          tar czf - run_out run.log stdout.log work/*/spec.json work/*/marking.json work/*/transcript_v5.json work/queries.txt 2>/dev/null | \
+            openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:DATA_KEY -out checked.tar.gz.enc || true
+      - name: Keep the encrypted bundle (downloadable from the run page for 7 days, needs DATA_KEY)
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: checked-${{ github.run_id }}
+          path: checked.tar.gz.enc
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Commit state (paper numbers only)
+        if: always()
+        run: |
+          git config user.name "checker-bot"
+          git config user.email "checker-bot@users.noreply.github.com"
+          git add -f state.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "checker run ${{ github.run_id }}" && \
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done)

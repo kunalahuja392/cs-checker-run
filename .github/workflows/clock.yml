@@ -1,0 +1,30 @@
+# Starts the Chartered Studies checker every hour. GitHub stopped firing check.yml's own schedule
+# (15 Dec 2026), while other workflows' schedules in this repo kept running - so this tiny workflow
+# is the clock and check.yml is started with workflow_dispatch (that also works with GITHUB_TOKEN).
+name: clock
+on:
+  schedule:
+    - cron: "7 1 * * *"
+    - cron: "7 3 * * *"
+    - cron: "7 5 * * *"
+    - cron: "7 7 * * *"
+    - cron: "7 9 * * *"
+    - cron: "7 11 * * *"
+    - cron: "7 13 * * *"
+    - cron: "7 15 * * *"
+    - cron: "7 17 * * *"
+    - cron: "7 19 * * *"
+    - cron: "7 21 * * *"
+    - cron: "7 23 * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start the Chartered Studies checker
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run check.yml -R "${{ github.repository }}" --ref main
