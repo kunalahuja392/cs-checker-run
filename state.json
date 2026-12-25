@@ -1,24 +1,24 @@
 {
  "batches": [
   {
-   "id": "msgbatch_01PArzYLZv1s2dTvjuzxkM6n",
+   "id": "msgbatch_0134ZoyPTp3RXdzUgcMMugxz",
    "items": {
-    "s33355t0": {
+    "s33365t0": {
      "row": {
-      "id": 33355,
-      "sheet": "CS33355",
+      "id": 33365,
+      "sheet": "CS33365",
       "status": "Not Checked",
-      "paper_file_id": 9692,
-      "paper_title": "TAX FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "VAISHNAVI E",
+      "paper_file_id": 9431,
+      "paper_title": "LAW TEST 1",
+      "marks": 40.0,
+      "student": "Shobhit Garg",
       "batch": "CA INTER REPEATERS BATCH",
       "deadline": "2026-12-25",
       "earned": null
      },
      "tries": 0
     },
-    "s33356t1": {
+    "s33356t2": {
      "row": {
       "id": 33356,
       "sheet": "CS33356",
@@ -31,11 +31,11 @@
       "deadline": "2026-12-25",
       "earned": null
      },
-     "tries": 1,
+     "tries": 2,
      "odd": false
     }
    },
-   "sent": "2026-12-25T11:46"
+   "sent": "2026-12-25T12:14"
   }
  ],
  "done": [
@@ -336,6 +336,7 @@
   33352,
   33359,
   33364,
-  33351
+  33351,
+  33355
  ]
 }
