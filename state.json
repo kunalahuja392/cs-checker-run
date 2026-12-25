@@ -1,54 +1,69 @@
 {
  "batches": [
   {
-   "id": "msgbatch_01CWXsxpFiNsxYNS4Kw623Y6",
+   "id": "msgbatch_01XA1FpYRMgEDaRr1yb577vt",
    "items": {
-    "s33348t0": {
+    "s33352t0": {
      "row": {
-      "id": 33348,
-      "sheet": "CS33348",
+      "id": 33352,
+      "sheet": "CS33352",
       "status": "Not Checked",
-      "paper_file_id": 9633,
-      "paper_title": "LAW HALF-COURSE TEST 1",
+      "paper_file_id": 9487,
+      "paper_title": "FM-SM HALF COURSE TEST 1",
       "marks": 70.0,
-      "student": "Darshana Chougule",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33349t0": {
-     "row": {
-      "id": 33349,
-      "sheet": "CS33349",
-      "status": "Not Checked",
-      "paper_file_id": 8762,
-      "paper_title": "AUDIT FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Janvi Jain",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33350t0": {
-     "row": {
-      "id": 33350,
-      "sheet": "CS33350",
-      "status": "Not Checked",
-      "paper_file_id": 9719,
-      "paper_title": "TAX MTP 1",
-      "marks": 100.0,
-      "student": "Namrata Banda",
+      "student": "Shaveta Rai",
       "batch": "CA INTER REPEATERS BATCH",
       "deadline": "2026-12-25",
       "earned": null
      },
      "tries": 0
     },
-    "s33351t0": {
+    "s33356t0": {
+     "row": {
+      "id": 33356,
+      "sheet": "CS33356",
+      "status": "Not Checked",
+      "paper_file_id": 9693,
+      "paper_title": "TAX FULL COURSE TEST 2",
+      "marks": 100.0,
+      "student": "VAISHNAVI E",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33359t0": {
+     "row": {
+      "id": 33359,
+      "sheet": "CS33359",
+      "status": "Not Checked",
+      "paper_file_id": 9398,
+      "paper_title": "ACC TEST 3",
+      "marks": 40.0,
+      "student": "M.A. Bijayalaxmi",
+      "batch": "CA FND REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33364t0": {
+     "row": {
+      "id": 33364,
+      "sheet": "CS33364",
+      "status": "Not Checked",
+      "paper_file_id": 10305,
+      "paper_title": "TAX MTP 2",
+      "marks": 100.0,
+      "student": "Anubhav Kashyap",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33351t1": {
      "row": {
       "id": 33351,
       "sheet": "CS33351",
@@ -61,70 +76,11 @@
       "deadline": "2026-12-25",
       "earned": null
      },
-     "tries": 0
-    },
-    "s33354t0": {
-     "row": {
-      "id": 33354,
-      "sheet": "CS33354",
-      "status": "Not Checked",
-      "paper_file_id": 9468,
-      "paper_title": "COST TEST 6",
-      "marks": 40.0,
-      "student": "YASH AGARWAL",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33358t0": {
-     "row": {
-      "id": 33358,
-      "sheet": "CS33358",
-      "status": "Not Checked",
-      "paper_file_id": 8571,
-      "paper_title": "AUDIT TEST 8 :- Audit Report",
-      "marks": 30.0,
-      "student": "Pulkit Agarwal",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33361t0": {
-     "row": {
-      "id": 33361,
-      "sheet": "CS33361",
-      "status": "Not Checked",
-      "paper_file_id": 9455,
-      "paper_title": "LAW HALF-COURSE TEST 1",
-      "marks": 70.0,
-      "student": "Subbalekshmi Sabu",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33362t0": {
-     "row": {
-      "id": 33362,
-      "sheet": "CS33362",
-      "status": "Not Checked",
-      "paper_file_id": 9786,
-      "paper_title": "ADV ACC FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Surya Vakade",
-      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
+     "tries": 1,
+     "odd": false
     }
    },
-   "sent": "2026-12-25T09:37"
+   "sent": "2026-12-25T10:43"
   }
  ],
  "done": [
@@ -414,6 +370,13 @@
   33330,
   33340,
   33344,
-  33339
+  33339,
+  33348,
+  33349,
+  33350,
+  33354,
+  33358,
+  33361,
+  33362
  ]
 }
