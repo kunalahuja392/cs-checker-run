@@ -1,5 +1,132 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_01CWXsxpFiNsxYNS4Kw623Y6",
+   "items": {
+    "s33348t0": {
+     "row": {
+      "id": 33348,
+      "sheet": "CS33348",
+      "status": "Not Checked",
+      "paper_file_id": 9633,
+      "paper_title": "LAW HALF-COURSE TEST 1",
+      "marks": 70.0,
+      "student": "Darshana Chougule",
+      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33349t0": {
+     "row": {
+      "id": 33349,
+      "sheet": "CS33349",
+      "status": "Not Checked",
+      "paper_file_id": 8762,
+      "paper_title": "AUDIT FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "Janvi Jain",
+      "batch": "CA INTER PRIME BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33350t0": {
+     "row": {
+      "id": 33350,
+      "sheet": "CS33350",
+      "status": "Not Checked",
+      "paper_file_id": 9719,
+      "paper_title": "TAX MTP 1",
+      "marks": 100.0,
+      "student": "Namrata Banda",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33351t0": {
+     "row": {
+      "id": 33351,
+      "sheet": "CS33351",
+      "status": "Not Checked",
+      "paper_file_id": 9445,
+      "paper_title": "TAX TEST 5",
+      "marks": 40.0,
+      "student": "Vanya Gupta",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33354t0": {
+     "row": {
+      "id": 33354,
+      "sheet": "CS33354",
+      "status": "Not Checked",
+      "paper_file_id": 9468,
+      "paper_title": "COST TEST 6",
+      "marks": 40.0,
+      "student": "YASH AGARWAL",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33358t0": {
+     "row": {
+      "id": 33358,
+      "sheet": "CS33358",
+      "status": "Not Checked",
+      "paper_file_id": 8571,
+      "paper_title": "AUDIT TEST 8 :- Audit Report",
+      "marks": 30.0,
+      "student": "Pulkit Agarwal",
+      "batch": "CA INTER SUCCESS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33361t0": {
+     "row": {
+      "id": 33361,
+      "sheet": "CS33361",
+      "status": "Not Checked",
+      "paper_file_id": 9455,
+      "paper_title": "LAW HALF-COURSE TEST 1",
+      "marks": 70.0,
+      "student": "Subbalekshmi Sabu",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33362t0": {
+     "row": {
+      "id": 33362,
+      "sheet": "CS33362",
+      "status": "Not Checked",
+      "paper_file_id": 9786,
+      "paper_title": "ADV ACC FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "Surya Vakade",
+      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    }
+   },
+   "sent": "2026-12-25T09:37"
+  }
+ ],
  "done": [
   32859,
   32844,
