@@ -1,24 +1,24 @@
 {
  "batches": [
   {
-   "id": "msgbatch_01XA1FpYRMgEDaRr1yb577vt",
+   "id": "msgbatch_01PArzYLZv1s2dTvjuzxkM6n",
    "items": {
-    "s33352t0": {
+    "s33355t0": {
      "row": {
-      "id": 33352,
-      "sheet": "CS33352",
+      "id": 33355,
+      "sheet": "CS33355",
       "status": "Not Checked",
-      "paper_file_id": 9487,
-      "paper_title": "FM-SM HALF COURSE TEST 1",
-      "marks": 70.0,
-      "student": "Shaveta Rai",
+      "paper_file_id": 9692,
+      "paper_title": "TAX FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "VAISHNAVI E",
       "batch": "CA INTER REPEATERS BATCH",
       "deadline": "2026-12-25",
       "earned": null
      },
      "tries": 0
     },
-    "s33356t0": {
+    "s33356t1": {
      "row": {
       "id": 33356,
       "sheet": "CS33356",
@@ -31,56 +31,11 @@
       "deadline": "2026-12-25",
       "earned": null
      },
-     "tries": 0
-    },
-    "s33359t0": {
-     "row": {
-      "id": 33359,
-      "sheet": "CS33359",
-      "status": "Not Checked",
-      "paper_file_id": 9398,
-      "paper_title": "ACC TEST 3",
-      "marks": 40.0,
-      "student": "M.A. Bijayalaxmi",
-      "batch": "CA FND REPEATERS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33364t0": {
-     "row": {
-      "id": 33364,
-      "sheet": "CS33364",
-      "status": "Not Checked",
-      "paper_file_id": 10305,
-      "paper_title": "TAX MTP 2",
-      "marks": 100.0,
-      "student": "Anubhav Kashyap",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33351t1": {
-     "row": {
-      "id": 33351,
-      "sheet": "CS33351",
-      "status": "Not Checked",
-      "paper_file_id": 9445,
-      "paper_title": "TAX TEST 5",
-      "marks": 40.0,
-      "student": "Vanya Gupta",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
      "tries": 1,
      "odd": false
     }
    },
-   "sent": "2026-12-25T10:43"
+   "sent": "2026-12-25T11:46"
   }
  ],
  "done": [
@@ -377,6 +332,10 @@
   33354,
   33358,
   33361,
-  33362
+  33362,
+  33352,
+  33359,
+  33364,
+  33351
  ]
 }
