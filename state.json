@@ -1,57 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_01DxRJFcojGKRwTHYxWr424i",
-   "items": {
-    "s33353t0": {
-     "row": {
-      "id": 33353,
-      "sheet": "CS33353",
-      "status": "Not Checked",
-      "paper_file_id": 9610,
-      "paper_title": "COST FULL COURSE TEST 2",
-      "marks": 100.0,
-      "student": "Mukund Damani",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33356t0": {
-     "row": {
-      "id": 33356,
-      "sheet": "CS33356",
-      "status": "Not Checked",
-      "paper_file_id": 9693,
-      "paper_title": "TAX FULL COURSE TEST 2",
-      "marks": 100.0,
-      "student": "VAISHNAVI E",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33360t0": {
-     "row": {
-      "id": 33360,
-      "sheet": "CS33360",
-      "status": "Not Checked",
-      "paper_file_id": 9722,
-      "paper_title": "COST MTP 1",
-      "marks": 100.0,
-      "student": "Sheikh Aslaf",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    }
-   },
-   "sent": "2026-12-25T13:55"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -352,6 +300,9 @@
   33364,
   33351,
   33355,
-  33365
+  33365,
+  33353,
+  33356,
+  33360
  ]
 }
