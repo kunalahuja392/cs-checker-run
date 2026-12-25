@@ -1,5 +1,207 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_01JYZoMuecdL63iikgPKDTE2",
+   "items": {
+    "s33366t0": {
+     "row": {
+      "id": 33366,
+      "sheet": "CS33366",
+      "status": "Not Checked",
+      "paper_file_id": 9706,
+      "paper_title": "COST MTP 1",
+      "marks": 100.0,
+      "student": "Chahat Singhal",
+      "batch": "CA INTER  MTP BATCH JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33368t0": {
+     "row": {
+      "id": 33368,
+      "sheet": "CS33368",
+      "status": "Not Checked",
+      "paper_file_id": 9630,
+      "paper_title": "LAW FULL COURSE TEST 2",
+      "marks": 100.0,
+      "student": "Sanyukta Bhavsar",
+      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33369t0": {
+     "row": {
+      "id": 33369,
+      "sheet": "CS33369",
+      "status": "Not Checked",
+      "paper_file_id": 10374,
+      "paper_title": "LAW FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "Pratham Shah",
+      "batch": "CA FOUNDATION FREE MOCK FOR JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33370t0": {
+     "row": {
+      "id": 33370,
+      "sheet": "CS33370",
+      "status": "Not Checked",
+      "paper_file_id": 10257,
+      "paper_title": "LAW MTP 1",
+      "marks": 100.0,
+      "student": "K. Raginee Rao",
+      "batch": "CA FND REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33374t0": {
+     "row": {
+      "id": 33374,
+      "sheet": "CS33374",
+      "status": "Not Checked",
+      "paper_file_id": 9685,
+      "paper_title": "LAW MTP 1",
+      "marks": 100.0,
+      "student": "Ayush Yadav",
+      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33375t0": {
+     "row": {
+      "id": 33375,
+      "sheet": "CS33375",
+      "status": "Not Checked",
+      "paper_file_id": 10304,
+      "paper_title": "LAW MTP 2",
+      "marks": 100.0,
+      "student": "Nisha Chavhan",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33376t0": {
+     "row": {
+      "id": 33376,
+      "sheet": "CS33376",
+      "status": "Not Checked",
+      "paper_file_id": 9678,
+      "paper_title": "LAW MTP 1",
+      "marks": 100.0,
+      "student": "Y B",
+      "batch": "CA INTER  MTP BATCH JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33377t0": {
+     "row": {
+      "id": 33377,
+      "sheet": "CS33377",
+      "status": "Not Checked",
+      "paper_file_id": 9692,
+      "paper_title": "TAX FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "Shruthi Meenakshi Iyer",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33378t0": {
+     "row": {
+      "id": 33378,
+      "sheet": "CS33378",
+      "status": "Not Checked",
+      "paper_file_id": 8509,
+      "paper_title": "ADV ACC TEST 10 :- Accounting Standards For Consolidated Financial Statements",
+      "marks": 30.0,
+      "student": "Manisha Kumari",
+      "batch": "CA INTER SUCCESS BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33379t0": {
+     "row": {
+      "id": 33379,
+      "sheet": "CS33379",
+      "status": "Not Checked",
+      "paper_file_id": 9678,
+      "paper_title": "LAW MTP 1",
+      "marks": 100.0,
+      "student": "Prince Xavier",
+      "batch": "CA INTER  MTP BATCH JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33380t0": {
+     "row": {
+      "id": 33380,
+      "sheet": "CS33380",
+      "status": "Not Checked",
+      "paper_file_id": 8730,
+      "paper_title": "LAW TEST 5",
+      "marks": 40.0,
+      "student": "Shipra Chauhan",
+      "batch": "CA INTER PRIME BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33381t0": {
+     "row": {
+      "id": 33381,
+      "sheet": "CS33381",
+      "status": "Not Checked",
+      "paper_file_id": 9681,
+      "paper_title": "LAW MTP 1",
+      "marks": 100.0,
+      "student": "Shipra Chauhan",
+      "batch": "CA INTER PRIME BATCH",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33382t0": {
+     "row": {
+      "id": 33382,
+      "sheet": "CS33382",
+      "status": "Not Checked",
+      "paper_file_id": 9986,
+      "paper_title": "AUDIT TEST 8 :- Audit Report",
+      "marks": 30.0,
+      "student": "ALMAS KHAN",
+      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
+      "deadline": "2026-12-25",
+      "earned": null
+     },
+     "tries": 0
+    }
+   },
+   "sent": "2026-12-25T17:02"
+  }
+ ],
  "done": [
   32859,
   32844,
