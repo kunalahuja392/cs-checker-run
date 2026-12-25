@@ -1,92 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_017qmcHccMSd3CStYYm4pqi1",
-   "items": {
-    "s33317t1": {
-     "row": {
-      "id": 33317,
-      "sheet": "CS33317",
-      "status": "Not Checked",
-      "paper_file_id": 9735,
-      "paper_title": "ADV ACC TEST 11 :- Financial Statements Of Companies",
-      "marks": 30.0,
-      "student": "PREETI TANWAR",
-      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
-      "deadline": "2026-12-24",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": true
-    },
-    "s33326t1": {
-     "row": {
-      "id": 33326,
-      "sheet": "CS33326",
-      "status": "Not Checked",
-      "paper_file_id": 8738,
-      "paper_title": "LAW FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Priya Sharma",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2026-12-24",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": false
-    },
-    "s33330t1": {
-     "row": {
-      "id": 33330,
-      "sheet": "CS33330",
-      "status": "Not Checked",
-      "paper_file_id": 8602,
-      "paper_title": "FM-SM TEST 13 :- Strategic Choices",
-      "marks": 30.0,
-      "student": "SHRUTI VANJARE",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2026-12-24",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": false
-    },
-    "s33340t1": {
-     "row": {
-      "id": 33340,
-      "sheet": "CS33340",
-      "status": "Not Checked",
-      "paper_file_id": 10229,
-      "paper_title": "FMSM MTP 1",
-      "marks": 100.0,
-      "student": "Shishir Shekhar",
-      "batch": "CA INTER  MTP BATCH JAN 2027",
-      "deadline": "2026-12-24",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": true
-    },
-    "s33344t1": {
-     "row": {
-      "id": 33344,
-      "sheet": "CS33344",
-      "status": "Not Checked",
-      "paper_file_id": 10266,
-      "paper_title": "ADV ACC MTP 2",
-      "marks": 100.0,
-      "student": "ROOHPREET KAUR",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-24",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": false
-    }
-   },
-   "sent": "2026-12-24T23:42"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -368,6 +281,12 @@
   33337,
   33338,
   33341,
-  33347
+  33347,
+  33317,
+  33326,
+  33330,
+  33340,
+  33344,
+  33339
  ]
 }
