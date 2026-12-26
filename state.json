@@ -1,87 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_01VuWkZEtLggQCuWTvupgkvg",
-   "items": {
-    "s33367t0": {
-     "row": {
-      "id": 33367,
-      "sheet": "CS33367",
-      "status": "Not Checked",
-      "paper_file_id": 8713,
-      "paper_title": "LAW FULL COURSE TEST 2",
-      "marks": 100.0,
-      "student": "Rabza Nalband",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2026-12-25",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33403t0": {
-     "row": {
-      "id": 33403,
-      "sheet": "CS33403",
-      "status": "Not Checked",
-      "paper_file_id": 9669,
-      "paper_title": "ADV ACC MTP 1",
-      "marks": 100.0,
-      "student": "Aayush Shiraswal",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-26",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33409t0": {
-     "row": {
-      "id": 33409,
-      "sheet": "CS33409",
-      "status": "Not Checked",
-      "paper_file_id": 10232,
-      "paper_title": "AUDIT MTP 1",
-      "marks": 100.0,
-      "student": "Pavan Nethi",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2026-12-26",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33410t0": {
-     "row": {
-      "id": 33410,
-      "sheet": "CS33410",
-      "status": "Not Checked",
-      "paper_file_id": 10304,
-      "paper_title": "LAW MTP 2",
-      "marks": 100.0,
-      "student": "Mayur Vaggu",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-26",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33411t0": {
-     "row": {
-      "id": 33411,
-      "sheet": "CS33411",
-      "status": "Not Checked",
-      "paper_file_id": 10281,
-      "paper_title": "TAX MTP 2",
-      "marks": 100.0,
-      "student": "VAISHNAVI JAIPURKAR",
-      "batch": "CA INTER  MTP BATCH JAN 2027",
-      "deadline": "2026-12-26",
-      "earned": null
-     },
-     "tries": 0
-    }
-   },
-   "sent": "2026-12-26T11:06"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -423,6 +341,11 @@
   33406,
   33407,
   33398,
-  33373
+  33373,
+  33367,
+  33403,
+  33409,
+  33410,
+  33411
  ]
 }
