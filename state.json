@@ -1,5 +1,60 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_01Jq4Vs86LREpekR8c5dgom7",
+   "items": {
+    "s33394t1": {
+     "row": {
+      "id": 33394,
+      "sheet": "CS33394",
+      "status": "Not Checked",
+      "paper_file_id": 9717,
+      "paper_title": "TAX MTP 1",
+      "marks": 100.0,
+      "student": "Subbalekshmi Sabu",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-26",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    },
+    "s33395t1": {
+     "row": {
+      "id": 33395,
+      "sheet": "CS33395",
+      "status": "Not Checked",
+      "paper_file_id": 10117,
+      "paper_title": "TAX RTP",
+      "marks": 100.0,
+      "student": "Ashu Kumari",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-26",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    },
+    "s33396t1": {
+     "row": {
+      "id": 33396,
+      "sheet": "CS33396",
+      "status": "Not Checked",
+      "paper_file_id": 9693,
+      "paper_title": "TAX FULL COURSE TEST 2",
+      "marks": 100.0,
+      "student": "Jiya Shah",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-26",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": true
+    }
+   },
+   "sent": "2026-12-26T08:25"
+  }
+ ],
  "done": [
   32859,
   32844,
@@ -315,6 +370,16 @@
   33379,
   33380,
   33381,
-  33382
+  33382,
+  33384,
+  33385,
+  33386,
+  33387,
+  33388,
+  33389,
+  33390,
+  33391,
+  33392,
+  33393
  ]
 }
