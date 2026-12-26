@@ -70,7 +70,8 @@ jobs:
         # output goes to run.log only (public repo: no names in the visible log)
         run: |
           set +e
-          python run.py ${{ inputs.only && format('--only {0}', inputs.only) || '' }} > stdout.log 2>&1
+          # stop after 62 min so the save/commit steps still run inside the 80-min job limit
+          timeout -s INT 62m python run.py ${{ inputs.only && format('--only {0}', inputs.only) || '' }} > stdout.log 2>&1
           rc=$?
           echo "checker finished, exit code $rc, $(grep -c 'run: CS' run.log) sheet(s) checked (details emailed to Kunal)"
           exit $rc

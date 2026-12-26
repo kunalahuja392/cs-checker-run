@@ -179,17 +179,24 @@ def main():
     def collect():
         """Process every finished batch; returns sheets to ask again."""
         resubmit = []
+        try:    # sheets already uploaded (e.g. by a run that was cut off before saving) must not be uploaded again
+            status = {r["id"]: r["status"] for r in p.my_checkings()}
+        except Exception:
+            status = {}
         for b in list(st["batches"]):
             results = mark.batch_results(b["id"])
             if results is None:
                 log.info("batch %s still running", b["id"]); continue
             for cid, item in b["items"].items():
                 row = item["row"]
+                if row["id"] in st["done"] or status.get(row["id"], "Not Checked") != "Not Checked":
+                    if row["id"] not in st["done"]: st["done"].append(row["id"])
+                    log.info("%s already checked on the portal - skipped", row["sheet"]); continue
                 try:
                     txt, cost, err = results.get(cid, (None, 0.0, "missing"))
                     r = handle_reply(p, row, txt, cost, upload, odd_ok=item.get("odd", False)) if txt else f"batch error {err}"
                     if r is True:
-                        st["done"].append(row["id"])
+                        st["done"].append(row["id"]); save_state(st)
                     elif item.get("tries", 0) + 1 < MAX_TRIES:
                         log.warning("%s: reply rejected (%s) - asking again", row["sheet"], r[:300])
                         resubmit.append((row, r, item.get("tries", 0) + 1))
@@ -237,7 +244,7 @@ def main():
                     up = upload and row["status"] == "Not Checked"     # re-marking an uploaded sheet = test only
                     r = handle_reply(p, row, txt, cost, up, odd_ok=bool(note and "check that answer" in note))
                     if r is True:
-                        st["done"].append(row["id"]); break
+                        st["done"].append(row["id"]); save_state(st); break
                     note = r; log.warning("%s: reply rejected (%s) - asking again", row["sheet"], r)
                 else:
                     ISSUES.append(f"{row['sheet']} {row['student']}: failed the quality check {MAX_TRIES} times ({note[:150]}) - held for hand check")
