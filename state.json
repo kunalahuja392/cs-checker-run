@@ -1,5 +1,28 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_01PgEta2kH33HcSG1uZbK1CC",
+   "items": {
+    "s33413t1": {
+     "row": {
+      "id": 33413,
+      "sheet": "CS33413",
+      "status": "Not Checked",
+      "paper_file_id": 10357,
+      "paper_title": "LAW MTP 2",
+      "marks": 100.0,
+      "student": "K. Raginee Rao",
+      "batch": "CA FND REPEATERS BATCH",
+      "deadline": "2026-12-26",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    }
+   },
+   "sent": "2026-12-26T15:31"
+  }
+ ],
  "done": [
   32859,
   32844,
