@@ -14,7 +14,7 @@ Each run:
 
 Never rejects sheets, never answers queries, never changes a query status.
 """
-import argparse, csv, datetime as dt, json, logging, os, re, subprocess, time
+import argparse, csv, datetime as dt, json, logging, os, re, subprocess, time, shutil
 START = time.time()
 from pathlib import Path
 
@@ -244,6 +244,9 @@ def main():
     todo = [r for r in rows if r["id"] in only] if only else \
         [r for r in rows if r["status"] == "Not Checked" and r["id"] not in pending and r["id"] not in st["done"]]
     todo.sort(key=lambda r: r["deadline"] or "")
+    for r in todo:      # a sheet Kunal had sent back, now uploaded again: forget the first file and what was read from it
+        if r["id"] in st.get("sent_back", []) and r["status"] == "Not Checked":
+            shutil.rmtree(wdir(r), ignore_errors=True); st["sent_back"].remove(r["id"]); save_state(st)
     reqs, items = [], {}
     held, limit = [], ""
     for row in todo:
