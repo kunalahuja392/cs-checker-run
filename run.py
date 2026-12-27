@@ -254,11 +254,14 @@ def main():
             log.exception("%s failed: %s", row["sheet"], e); ISSUES.append(f"{row['sheet']} {row['student']}: error - {e}")
     sent = submit(resubmit, reqs, items)
     # ---- 3. wait for this run's batches (GitHub's timer skips slots, so finish the work in the same run) ----
-    until = time.time() + WAIT_MIN * 60
-    while st["batches"] and time.time() < until:
-        time.sleep(60)
-        again = collect()
-        if again: sent += submit(again)
+    until = min(time.time() + WAIT_MIN * 60, START + 50 * 60)   # leave time to save, email and commit before the 62-min stop
+    try:
+        while st["batches"] and time.time() < until:
+            time.sleep(60)
+            again = collect()
+            if again: sent += submit(again)
+    except KeyboardInterrupt:
+        log.warning("time limit reached while waiting for batches - the next run collects them")
     save_state(st)
     try:
         for label, items in p.attention().items():
