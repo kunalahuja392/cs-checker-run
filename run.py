@@ -32,7 +32,7 @@ def load_env():
 
 load_env()
 from portal import Portal                      # noqa: E402
-from transcribe import transcribe, as_text, normalize   # noqa: E402
+from transcribe import transcribe, as_text, normalize, GeminiDailyLimit   # noqa: E402
 import mark, omark                             # noqa: E402
 from notify import send_summary                # noqa: E402
 
@@ -233,6 +233,7 @@ def main():
         [r for r in rows if r["status"] == "Not Checked" and r["id"] not in pending and r["id"] not in st["done"]]
     todo.sort(key=lambda r: r["deadline"] or "")
     reqs, items = [], {}
+    held, limit = [], ""
     for row in todo:
         if time.time() - START > 40 * 60:      # leave the rest for the next run (job stops at 62 min)
             log.info("time budget used - %d sheet(s) left for the next run", len(todo) - todo.index(row)); break
@@ -253,8 +254,13 @@ def main():
                     ISSUES.append(f"{row['sheet']} {row['student']}: failed the quality check {MAX_TRIES} times ({note[:150]}) - held for hand check")
                 continue
             cid = f"s{row['id']}t0"; reqs.append((cid, request(row, pages, mat))); items[cid] = {"row": row, "tries": 0}
+        except GeminiDailyLimit as e:          # later sheets still get a turn: they may already be fully read
+            log.warning("%s waits: %s", row["sheet"], e); held.append(row["sheet"]); limit = str(e)
         except Exception as e:
             log.exception("%s failed: %s", row["sheet"], e); ISSUES.append(f"{row['sheet']} {row['student']}: error - {e}")
+    if held:
+        ISSUES.append(f"Google's daily limit for reading pages is used up - {len(held)} sheet(s) wait and are read "
+                      f"automatically after the reset (about 1:30 PM IST): {', '.join(held)} [{limit}]")
     sent = submit(resubmit, reqs, items)
     # ---- 3. wait for this run's batches (GitHub's timer skips slots, so finish the work in the same run) ----
     until = min(time.time() + WAIT_MIN * 60, START + 50 * 60)   # leave time to save, email and commit before the 62-min stop

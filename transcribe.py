@@ -152,6 +152,27 @@ def _read_omr(im, key=None, pin=0, pout=0):
     log.info("OMR page: %d answers read from the bubbles", len(lines))
     return lines, 0.0
 
+
+class GeminiDailyLimit(RuntimeError):
+    """Google's per-day request limit for this key is used up (resets at midnight Pacific = 13:30 IST in winter)."""
+
+
+def _why(r):
+    """(reason in words, True if a per-day limit, seconds Google asks to wait) from an error reply."""
+    try:
+        e = r.json().get("error", {})
+    except ValueError:
+        return f"error {r.status_code}", False, 0
+    quotas, delay = [], 0
+    for d in e.get("details") or []:
+        for v in d.get("violations") or []:
+            quotas.append(f"{v.get('quotaId') or v.get('quotaMetric') or 'quota'} limit {v.get('quotaValue', '?')}")
+        m = re.match(r"(\d+(?:\.\d+)?)s$", str(d.get("retryDelay") or ""))
+        if m: delay = float(m.group(1))
+    msg = f"error {r.status_code} {e.get('status', '')}: " + ("; ".join(quotas) or str(e.get("message", ""))[:200])
+    return msg, any("PerDay" in q for q in quotas), delay
+
+
 def _gemini(img, key, prompt=None, schema=None, color=False, side=None):
     im = img.convert("RGB" if color else "L")
     im.thumbnail((side or MAX_SIDE,) * 2)
@@ -160,9 +181,15 @@ def _gemini(img, key, prompt=None, schema=None, color=False, side=None):
                                     {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}}]}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "maxOutputTokens": 32768,
                                  "responseSchema": schema or (SCHEMA_OLD if prompt is PROMPT_OLD else SCHEMA)}}
-    wait = 10; bad_json = 0
+    wait = 10; bad_json = 0; net = 0; last = ""
     for _ in range(8):
-        r = requests.post(URL.format(m=GEMINI_MODEL), params={"key": key}, json=body, timeout=180)
+        try:        # key in a header, not the address: network errors print the address into the log and the email
+            r = requests.post(URL.format(m=GEMINI_MODEL), headers={"x-goog-api-key": key}, json=body, timeout=180)
+        except (requests.Timeout, requests.ConnectionError) as e:   # one slow page must not lose the whole sheet
+            net += 1; last = f"no answer from Google ({type(e).__name__})"
+            log.warning("Gemini: %s - try %d", last, net)
+            if net >= 3: break
+            time.sleep(wait); continue
         if r.status_code == 200:
             j = r.json()
             txt = "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
@@ -177,9 +204,13 @@ def _gemini(img, key, prompt=None, schema=None, color=False, side=None):
                     return {"lines": [], "legibility": "poor", "notes": "transcription failed (broken JSON)"}, 0, 0
                 continue
         if r.status_code in (429, 500, 502, 503, 504):
-            time.sleep(wait); wait = min(wait * 2, 120); continue
+            last, daily, delay = _why(r)
+            log.warning("Gemini: %s", last)
+            if daily:                                  # waiting minutes cannot help - only the daily reset or a higher limit
+                raise GeminiDailyLimit(last)
+            time.sleep(min(max(wait, delay), 120)); wait = min(wait * 2, 120); continue
         raise RuntimeError(f"Gemini error {r.status_code}: {r.text[:300]}")
-    raise RuntimeError("Gemini kept failing")
+    raise RuntimeError(f"Gemini kept failing: {last}")
 
 
 def transcribe(pdf, workdir):
@@ -202,8 +233,19 @@ def transcribe(pdf, workdir):
         log.warning("cached transcript has an unreadable page - reading the sheet again")
     pin, pout = GEMINI_PRICE.get(GEMINI_MODEL, (0.25, 1.5))
     pages, images, cost = [], [], 0.0
+    # pages already read are kept, so a sheet that stops half way continues there instead of paying for every page again
+    part = os.path.join(workdir, "pages_done.json")
+    try:
+        saved = json.load(open(part))
+        kept, cost = {p["page"]: p for p in saved["pages"]}, saved["cost"]
+    except (OSError, ValueError, KeyError):
+        kept = {}
     for i, fp in enumerate(render(pdf)):
         im = Image.open(fp)
+        if i + 1 in kept:
+            pg = kept[i + 1]
+            images.append((im.rotate(-pg["rotation"], expand=True) if pg["rotation"] else im).convert("RGB")); pages.append(pg)
+            continue
         if _ink(im) < 0.0015:  # only a truly empty page is skipped (ruled lines and page numbers stay under this)
             images.append(im.convert("RGB"))
             pages.append({"page": i + 1, "rotation": 0, "legibility": "good", "blank": True, "notes": "blank", "lines": []})
@@ -241,6 +283,10 @@ def transcribe(pdf, workdir):
         pages.append({"page": i + 1, "rotation": rot, "legibility": res.get("legibility", ""), "blank": res.get("blank", False),
                       "notes": res.get("notes", ""), "lines": lines})
         log.info("page %d read: %d lines, %s", i + 1, len(lines), res.get("legibility"))
+        good = [p for p in pages if "transcription failed" not in (p.get("notes") or "")]
+        with open(part + ".tmp", "w") as f:
+            json.dump({"pages": good, "cost": cost}, f)
+        os.replace(part + ".tmp", part)
     imgdir = os.path.join(workdir, "pages"); os.makedirs(imgdir, exist_ok=True)
     for k, im in enumerate(images):
         side = int(os.environ.get("CLAUDE_IMG_SIDE", "1000"))
@@ -257,6 +303,7 @@ def transcribe(pdf, workdir):
     small[0].save(upright, save_all=True, append_images=small[1:], resolution=100, quality=60)
     normalize(pages)
     json.dump({"pages": pages, "upright": upright}, open(cache, "w"), indent=1)
+    if os.path.exists(part): os.remove(part)
     return pages, upright, cost
 
 
