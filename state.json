@@ -1,60 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_01VWi5v6UkGHVMaREkCqSAJC",
-   "items": {
-    "s33426t1": {
-     "row": {
-      "id": 33426,
-      "sheet": "CS33426",
-      "status": "Not Checked",
-      "paper_file_id": 10120,
-      "paper_title": "FMSM RTP",
-      "marks": 100.0,
-      "student": "YASH AGARWAL",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-27",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": true
-    },
-    "s33432t1": {
-     "row": {
-      "id": 33432,
-      "sheet": "CS33432",
-      "status": "Not Checked",
-      "paper_file_id": 9693,
-      "paper_title": "TAX FULL COURSE TEST 2",
-      "marks": 100.0,
-      "student": "Astik Maity",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-27",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": true
-    },
-    "s33435t1": {
-     "row": {
-      "id": 33435,
-      "sheet": "CS33435",
-      "status": "Not Checked",
-      "paper_file_id": 9639,
-      "paper_title": "FM-SM FULL COURSE TEST 2",
-      "marks": 100.0,
-      "student": "Monil Patel",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2026-12-27",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": false
-    }
-   },
-   "sent": "2026-12-27T11:55"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -425,6 +370,9 @@
   33439,
   33440,
   33443,
-  33444
+  33444,
+  33426,
+  33432,
+  33435
  ]
 }
