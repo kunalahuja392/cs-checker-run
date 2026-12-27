@@ -12,8 +12,10 @@ GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")
 GEMINI_PRICE = {"gemini-3.1-flash-lite": (0.25, 1.50), "gemini-3.8-flash": (1.50, 7.50), "gemini-3.7-flash": (1.50, 7.50)}
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 MAX_SIDE = int(os.environ.get("PAGE_MAX_SIDE", "1100"))
-# Backup reader (28 Dec 2026, Kunal): Claude, with the same ANTHROPIC_API_KEY as the marking
-CLAUDE_READ_MODEL = os.environ.get("CLAUDE_READ_MODEL", "off")
+# Backup reader (28 Dec 2026, Kunal): Claude, with the same ANTHROPIC_API_KEY as the marking. On 10 pages Google had read,
+# Sonnet 5.6 and Opus 5.6 read the hard figures better than Google (Rs 1.1 and 2.1 a page); Haiku 5.5 merged lines and
+# misread figures. "off" = no backup.
+CLAUDE_READ_MODEL = os.environ.get("CLAUDE_READ_MODEL", "claude-sonnet-5-6")
 CLAUDE_READ_EFFORT = os.environ.get("CLAUDE_READ_EFFORT", "low")
 CLAUDE_SIDE = 1540            # inside Claude's size limit for a page, so it is not resized and pixel boxes stay true
 CLAUDE_PARALLEL = 5
