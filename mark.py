@@ -11,7 +11,8 @@ RUBRIC_MODEL = os.environ.get("RUBRIC_MODEL", "claude-opus-5-5")
 MARK_MODEL = os.environ.get("MARK_MODEL", "claude-sonnet-5-5")
 MARK_EFFORT = os.environ.get("MARK_EFFORT", "medium")
 # USD per 1M tokens: input, output, cache write (5 min), cache read  (batch = half of these)
-PRICE = {"claude-opus-5-5": (4, 20, 5, 0.20), "claude-sonnet-5-5": (2, 10, 2.5, 0.10), "claude-haiku-5-5": (0.10, 0.50, 0.125, 0.01)}
+PRICE = {"claude-opus-5-6": (4, 20, 5, 0.20), "claude-sonnet-5-6": (2, 10, 2.5, 0.10),
+         "claude-opus-5-5": (4, 20, 5, 0.20), "claude-sonnet-5-5": (2, 10, 2.5, 0.10), "claude-haiku-5-5": (0.10, 0.50, 0.125, 0.01)}
 
 RULES = """You are a senior ICAI examiner checking for the Chartered Studies test series. Marking is EXTREMELY STRICT:
 no benefit of the doubt; when in doubt give the LOWER mark; marks in 0.5 steps; FINAL TOTAL MUST BE A WHOLE NUMBER

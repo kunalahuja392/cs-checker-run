@@ -32,7 +32,7 @@ def load_env():
 
 load_env()
 from portal import Portal                      # noqa: E402
-from transcribe import transcribe, as_text, normalize, GeminiDailyLimit   # noqa: E402
+from transcribe import transcribe, as_text, normalize, GeminiDailyLimit, ClaudeNoCredit   # noqa: E402
 import mark, omark                             # noqa: E402
 from notify import send_summary                # noqa: E402
 
@@ -147,6 +147,18 @@ def build_and_upload(portal, row, res, upload):
              total_rs, total_rs / npages, uploaded)
 
 
+def readers_html():
+    """Pages read today by each reader and what they really cost (from the APIs' own token counts)."""
+    try:
+        day = json.load(open(HERE / "work" / "readers.json")).get(dt.date.today().isoformat(), {})
+    except (OSError, ValueError):
+        return ""
+    names = {"google": "Google", "claude": "Claude (backup)"}
+    bits = [f"{names.get(k, k)} {v['pages']} (₹{v['usd'] * USD_INR:.2f}, ₹{v['usd'] * USD_INR / v['pages']:.2f}/page)"
+            for k, v in sorted(day.items(), reverse=True) if v["pages"]]
+    return "<p><b>Pages read today:</b> " + "; ".join(bits) + "</p>" if bits else ""
+
+
 def handle_reply(portal, row, txt, cost, upload, odd_ok=False):
     """Returns True when done, else the fix note."""
     meta_add(row, "mark_usd", cost); meta_add(row, "tries", 1)
@@ -256,6 +268,8 @@ def main():
             cid = f"s{row['id']}t0"; reqs.append((cid, request(row, pages, mat))); items[cid] = {"row": row, "tries": 0}
         except GeminiDailyLimit as e:          # later sheets still get a turn: they may already be fully read
             log.warning("%s waits: %s", row["sheet"], e); held.append(row["sheet"]); limit = str(e)
+        except ClaudeNoCredit as e:
+            ISSUES.append(f"The Claude API account is out of credit - top it up to go on; {row['sheet']} and later sheets wait [{e}]"); break
         except Exception as e:
             log.exception("%s failed: %s", row["sheet"], e); ISSUES.append(f"{row['sheet']} {row['student']}: error - {e}")
     if held:
@@ -281,7 +295,8 @@ def main():
     except Exception as e:
         log.warning("portal attention check failed: %s", e)
     for i in ISSUES: log.warning("ISSUE: %s", i)
-    send_summary(DONE, ISSUES, len([i for b in st["batches"] for i in b["items"]]), HERE / "costs.csv")
+    send_summary(DONE, ISSUES, len([i for b in st["batches"] for i in b["items"]]), HERE / "costs.csv",
+                 extra_html=readers_html())
     log.info("run finished (auto upload %s)", "ON" if upload else "OFF")
 
 

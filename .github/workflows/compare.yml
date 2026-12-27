@@ -1,0 +1,32 @@
+# One-off (28 Dec 2026): compare Claude's page reading with Google's on pages already read. Marks and uploads nothing.
+name: reader-comparison
+on:
+  workflow_dispatch:
+    inputs:
+      models: { description: "model:effort, comma separated", required: true, default: "claude-opus-5-6:low,claude-sonnet-5-6:low,claude-haiku-5-5:medium" }
+      pages: { description: "how many pages", required: true, default: "10" }
+permissions: { contents: read }
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            keys
+            work
+            output
+            costs.csv
+          key: checker-data-none
+          restore-keys: checker-data-
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MODELS: ${{ inputs.models }}
+          PAGES: ${{ inputs.pages }}
+        run: python compare.py "$MODELS" "$PAGES" 2>/dev/null
