@@ -67,6 +67,13 @@ if sys.argv[1] == "dump":
                     for w in sys.argv[3].split("|"):
                         for mm in list(re.finditer(re.escape(w), txt, re.I))[:3]:
                             print("KEY", n, w, "::", " ".join(txt[max(0, mm.start() - 1200):mm.start() + 1200].split()))
+elif sys.argv[1] == "fetch":          # fetch q9847,k9847,s33245: question paper / answer key / student sheet PDFs into work/export
+    (HERE / "work" / "export").mkdir(parents=True, exist_ok=True)
+    kinds = {"q": "questionpaper", "k": "solutionsheet", "s": "studentsheet"}
+    for item in sys.argv[2].split(","):
+        item = item.strip(); kind, num = kinds[item[0]], item[1:]
+        r = p._get(f"/admin/helper/{kind}/download/{num}")
+        (HERE / "work" / "export" / f"{item}.pdf").write_bytes(r.content); print("FETCH", item, len(r.content))
 elif sys.argv[1] == "post":
     for r in json.loads((HERE / sys.argv[2]).read_text()):
         n = str(r["id"]); page = p._get(f"/admin/queries/view/{n}").text
