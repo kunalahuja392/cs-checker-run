@@ -108,6 +108,12 @@ SCHEMA_OLD = {"type": "OBJECT", "properties": {
     "lines": _LINES({"y": {"type": "NUMBER"}, "x": {"type": "NUMBER"}, "x2": {"type": "NUMBER"}})}, "required": ["rotation", "lines"]}
 
 
+def _joined(lines):
+    """MCQ answers of several columns joined in one line ("1 b | 21 a | 41 c") - each answer needs its own tick or cross
+    (28 Dec, CS33463: one cross stood for five answers)."""
+    return sum(1 for l in lines if len(re.findall(r"(?<![\d,.])\d{1,3}\s*[).:\-]*\s*\(?[a-dA-D]\b", _txt(l))) >= 3) >= 4
+
+
 def _failed(res, im):
     """A read to redo: lines without text/position, a broken reply, or no lines on a page that has writing."""
     return (_bad(res) or "transcription failed" in str(res.get("notes") or "")
@@ -238,6 +244,8 @@ CLAUDE_PROMPT = PROMPT[:PROMPT.index("Return ONLY JSON")] + """This image is {w}
   the page is turned and sent again.
 - lines: one entry per written line, top to bottom. box_2d = [ymin, xmin, ymax, xmax] of that line's writing, in PIXELS of
   this image (ymax up to {h}, xmax up to {w}). Measure every line's box from the image itself.
+- Separate columns are NOT a table: when answers stand side by side in columns (MCQ 1-20, then 21-40, 41-60 ...), every
+  single answer is its own entry with its own box, going down one column and then the next. Never join them in one entry.
 """ + PROMPT[PROMPT.index("  A table row (e.g."):]
 CLAUDE_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["rotation", "blank", "legibility", "lines", "notes"],
     "properties": {"rotation": {"type": "integer", "enum": [0, 90, 180, 270]}, "blank": {"type": "boolean"},
@@ -299,6 +307,10 @@ def _read_page(num, im, ask, reader):
     if rot:  # make it upright and read again so positions match the upright page
         im = im.rotate(-rot, expand=True)
         res, c = ask(im); cost += c
+    if reader == "claude" and _joined(res.get("lines") or []):
+        log.warning("page %d: answers of several columns joined - reading again", num)
+        res2, c = ask(im); cost += c
+        if not _joined(res2.get("lines") or []): res = res2
     if _failed(res, im):   # empty / broken page: ask again, then (Gemini) the older format, then two halves
         for prompt in ((PROMPT, PROMPT_OLD) if reader == "google" else (None,)):
             log.warning("page %d came back with empty lines - reading again", num)
@@ -349,6 +361,7 @@ def transcribe(pdf, workdir):
             if any(p.get("blank") and not p["lines"] and k < len(ims) and _ink(Image.open(ims[k])) >= 0.0015
                    for k, p in enumerate(d["pages"])):
                 stale_omr = True              # a page cached as blank has writing by the new measure: re-read all
+        stale_omr = stale_omr or any(p.get("reader") == "claude" and _joined(p["lines"]) for p in d["pages"])
         _mcq = lambda L: sum(1 for l in L if re.search(r"(?i)\((i{1,3}|iv|[a-d])\)|\boption\b", l["text"])) >= max(4, 0.3 * len(L))
         stale_omr = stale_omr or any(_mcq(p["lines"]) and "mcq-hi" not in (p.get("notes") or "") for p in d["pages"])
         if not stale_omr and not any(_bad({"lines": p["lines"]}) or "transcription failed" in (p.get("notes") or "") for p in d["pages"]):
