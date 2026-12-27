@@ -15,6 +15,7 @@ Each run:
 Never rejects sheets, never answers queries, never changes a query status.
 """
 import argparse, csv, datetime as dt, json, logging, os, re, subprocess, time
+START = time.time()
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -233,6 +234,8 @@ def main():
     todo.sort(key=lambda r: r["deadline"] or "")
     reqs, items = [], {}
     for row in todo:
+        if time.time() - START > 40 * 60:      # leave the rest for the next run (job stops at 62 min)
+            log.info("time budget used - %d sheet(s) left for the next run", len(todo) - todo.index(row)); break
         try:
             if only:
                 (wdir(row) / "meta.json").unlink(missing_ok=True)
