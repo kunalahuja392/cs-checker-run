@@ -119,6 +119,9 @@ def build_and_upload(portal, row, res, upload):
     subprocess.run(["node", str(HERE / "csreport.mjs"), str(wdir(row) / "spec.json")], check=True, cwd=HERE)
     poor = [p["page"] for p in tr["pages"] if p["legibility"] == "poor"]
     uploaded = False
+    if res["total"] == 0:      # 0 marks is almost always a wrong file (question paper, blank page): Kunal decides
+        ISSUES.append(f"{row['sheet']} {row['student']}: 0/{row['marks']} - probably a wrong file (question paper or blank) - NOT uploaded, held for Kunal")
+        poor = poor or ["zero"]
     if upload and not poor:
         uploaded = portal.upload(row["id"], str(out), res["total"], res["feedback"])
     meta = json.load(open(wdir(row) / "meta.json"))
