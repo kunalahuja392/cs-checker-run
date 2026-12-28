@@ -1,44 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_019ewAFmSMfxhHG5KfgQyfLk",
-   "items": {
-    "s33489t1": {
-     "row": {
-      "id": 33489,
-      "sheet": "CS33489",
-      "status": "Not Checked",
-      "paper_file_id": 10362,
-      "paper_title": "ADV ACC FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Iqra Dalkhaniya",
-      "batch": "CA INTER FREE MOCK FOR JAN 2027",
-      "deadline": "2026-12-28",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": true
-    },
-    "s33494t1": {
-     "row": {
-      "id": 33494,
-      "sheet": "CS33494",
-      "status": "Not Checked",
-      "paper_file_id": 10304,
-      "paper_title": "LAW MTP 2",
-      "marks": 100.0,
-      "student": "VAISHNAVI E",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-28",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": false
-    }
-   },
-   "sent": "2026-12-28T19:10"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -456,7 +417,9 @@
   33491,
   33492,
   33493,
-  33480
+  33480,
+  33489,
+  33494
  ],
  "sent_back": [
   33427,
