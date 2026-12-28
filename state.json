@@ -1,9 +1,9 @@
 {
  "batches": [
   {
-   "id": "msgbatch_01MFmsd5k3Hyt7qBciAZtuwh",
+   "id": "msgbatch_019ewAFmSMfxhHG5KfgQyfLk",
    "items": {
-    "s33489t0": {
+    "s33489t1": {
      "row": {
       "id": 33489,
       "sheet": "CS33489",
@@ -16,69 +16,10 @@
       "deadline": "2026-12-28",
       "earned": null
      },
-     "tries": 0
+     "tries": 1,
+     "odd": true
     },
-    "s33490t0": {
-     "row": {
-      "id": 33490,
-      "sheet": "CS33490",
-      "status": "Not Checked",
-      "paper_file_id": 9424,
-      "paper_title": "ACC HALF-COURSE  TEST 1",
-      "marks": 70.0,
-      "student": "K. Raginee Rao",
-      "batch": "CA FND REPEATERS BATCH",
-      "deadline": "2026-12-28",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33491t0": {
-     "row": {
-      "id": 33491,
-      "sheet": "CS33491",
-      "status": "Not Checked",
-      "paper_file_id": 9430,
-      "paper_title": "ADV ACC TEST 2",
-      "marks": 40.0,
-      "student": "Mayur Vaggu",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-28",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33492t0": {
-     "row": {
-      "id": 33492,
-      "sheet": "CS33492",
-      "status": "Not Checked",
-      "paper_file_id": 10240,
-      "paper_title": "AUDIT MTP 1",
-      "marks": 100.0,
-      "student": "Sheikh Aslaf",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2026-12-28",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33493t0": {
-     "row": {
-      "id": 33493,
-      "sheet": "CS33493",
-      "status": "Not Checked",
-      "paper_file_id": 9664,
-      "paper_title": "COST FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Kajal Verma",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2026-12-28",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33494t0": {
+    "s33494t1": {
      "row": {
       "id": 33494,
       "sheet": "CS33494",
@@ -91,26 +32,11 @@
       "deadline": "2026-12-28",
       "earned": null
      },
-     "tries": 0
-    },
-    "s33480t1": {
-     "row": {
-      "id": 33480,
-      "sheet": "CS33480",
-      "status": "Not Checked",
-      "paper_file_id": 8348,
-      "paper_title": "ACC TEST 5 :- Depreciation and Amortisation",
-      "marks": 30.0,
-      "student": "Govind Ram Kandoi",
-      "batch": "CA FND SUCCESS BATCH",
-      "deadline": "2026-12-28",
-      "earned": null
-     },
      "tries": 1,
-     "odd": true
+     "odd": false
     }
    },
-   "sent": "2026-12-28T17:51"
+   "sent": "2026-12-28T19:10"
   }
  ],
  "done": [
@@ -525,7 +451,12 @@
   33483,
   33484,
   33485,
-  33486
+  33486,
+  33490,
+  33491,
+  33492,
+  33493,
+  33480
  ],
  "sent_back": [
   33427,
