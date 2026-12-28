@@ -1,5 +1,102 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_019hQWGybjUNFrYhnyHgCBxe",
+   "items": {
+    "s33470t0": {
+     "row": {
+      "id": 33470,
+      "sheet": "CS33470",
+      "status": "Not Checked",
+      "paper_file_id": 9718,
+      "paper_title": "COST MTP 1",
+      "marks": 100.0,
+      "student": "YASH AGARWAL",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-28",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33471t0": {
+     "row": {
+      "id": 33471,
+      "sheet": "CS33471",
+      "status": "Not Checked",
+      "paper_file_id": 10354,
+      "paper_title": "ACC MTP 2",
+      "marks": 100.0,
+      "student": "Sanjana Gupta",
+      "batch": "CA FND PRIME BATCH",
+      "deadline": "2026-12-28",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33472t0": {
+     "row": {
+      "id": 33472,
+      "sheet": "CS33472",
+      "status": "Not Checked",
+      "paper_file_id": 10329,
+      "paper_title": "AUDIT MTP 2",
+      "marks": 100.0,
+      "student": "Shishir Shekhar",
+      "batch": "CA INTER  MTP BATCH JAN 2027",
+      "deadline": "2026-12-28",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33473t0": {
+     "row": {
+      "id": 33473,
+      "sheet": "CS33473",
+      "status": "Not Checked",
+      "paper_file_id": 9901,
+      "paper_title": "ADV ACC TEST 14:- Accounting For Reconstruction Of Companies",
+      "marks": 30.0,
+      "student": "Deep Narayan Mishra",
+      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
+      "deadline": "2026-12-28",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33474t0": {
+     "row": {
+      "id": 33474,
+      "sheet": "CS33474",
+      "status": "Not Checked",
+      "paper_file_id": 9706,
+      "paper_title": "COST MTP 1",
+      "marks": 100.0,
+      "student": "Sharmin Shaikh",
+      "batch": "CA INTER  MTP BATCH JAN 2027",
+      "deadline": "2026-12-28",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33475t0": {
+     "row": {
+      "id": 33475,
+      "sheet": "CS33475",
+      "status": "Not Checked",
+      "paper_file_id": 9483,
+      "paper_title": "AUDIT HALF COURSE TEST 1",
+      "marks": 70.0,
+      "student": "Vivek Kumar",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-28",
+      "earned": null
+     },
+     "tries": 0
+    }
+   },
+   "sent": "2026-12-28T10:14"
+  }
+ ],
  "done": [
   32859,
   32844,
