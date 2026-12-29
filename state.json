@@ -1,184 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_013qGFNd7op8kZ7K1ddEPm15",
-   "items": {
-    "s33507t0": {
-     "row": {
-      "id": 33507,
-      "sheet": "CS33507",
-      "status": "Not Checked",
-      "paper_file_id": 9477,
-      "paper_title": "AUDIT FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Vivek Kumar",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33508t0": {
-     "row": {
-      "id": 33508,
-      "sheet": "CS33508",
-      "status": "Not Checked",
-      "paper_file_id": 9669,
-      "paper_title": "ADV ACC MTP 1",
-      "marks": 100.0,
-      "student": "Mayur Vaggu",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33509t0": {
-     "row": {
-      "id": 33509,
-      "sheet": "CS33509",
-      "status": "Not Checked",
-      "paper_file_id": 10229,
-      "paper_title": "FMSM MTP 1",
-      "marks": 100.0,
-      "student": "Pragun Agarwal",
-      "batch": "CA INTER  MTP BATCH JAN 2027",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33510t0": {
-     "row": {
-      "id": 33510,
-      "sheet": "CS33510",
-      "status": "Not Checked",
-      "paper_file_id": 10330,
-      "paper_title": "AUDIT MTP 2",
-      "marks": 100.0,
-      "student": "Riddhi Mehta",
-      "batch": "CA INTER  MTP BATCH JAN 2027",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33500t1": {
-     "row": {
-      "id": 33500,
-      "sheet": "CS33500",
-      "status": "Not Checked",
-      "paper_file_id": 10245,
-      "paper_title": "FMSM MTP 1",
-      "marks": 100.0,
-      "student": "YASH AGARWAL",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": true
-    }
-   },
-   "sent": "2026-12-29T15:43"
-  },
-  {
-   "id": "msgbatch_01Bk9AQ1NgDQCqAub36pXvtt",
-   "items": {
-    "s33511t0": {
-     "row": {
-      "id": 33511,
-      "sheet": "CS33511",
-      "status": "Not Checked",
-      "paper_file_id": 8749,
-      "paper_title": "FM-SM TEST 2",
-      "marks": 40.0,
-      "student": "Tejash Pandey",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33512t0": {
-     "row": {
-      "id": 33512,
-      "sheet": "CS33512",
-      "status": "Not Checked",
-      "paper_file_id": 9685,
-      "paper_title": "LAW MTP 1",
-      "marks": 100.0,
-      "student": "V. Monish Kumar",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33513t0": {
-     "row": {
-      "id": 33513,
-      "sheet": "CS33513",
-      "status": "Not Checked",
-      "paper_file_id": 8356,
-      "paper_title": "LAW FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Janki Movaliya",
-      "batch": "CA FND SUCCESS BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33514t0": {
-     "row": {
-      "id": 33514,
-      "sheet": "CS33514",
-      "status": "Not Checked",
-      "paper_file_id": 9483,
-      "paper_title": "AUDIT HALF COURSE TEST 1",
-      "marks": 70.0,
-      "student": "SIYA .",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33515t0": {
-     "row": {
-      "id": 33515,
-      "sheet": "CS33515",
-      "status": "Not Checked",
-      "paper_file_id": 10374,
-      "paper_title": "LAW FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Gaurang Sharma",
-      "batch": "CA FOUNDATION FREE MOCK FOR JAN 2027",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33516t0": {
-     "row": {
-      "id": 33516,
-      "sheet": "CS33516",
-      "status": "Not Checked",
-      "paper_file_id": 9673,
-      "paper_title": "ADV ACC MTP 1",
-      "marks": 100.0,
-      "student": "Manisha Kumari",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    }
-   },
-   "sent": "2026-12-29T16:12"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -610,7 +431,18 @@
   33505,
   33506,
   33517,
-  33518
+  33518,
+  33507,
+  33508,
+  33509,
+  33510,
+  33500,
+  33511,
+  33512,
+  33513,
+  33514,
+  33515,
+  33516
  ],
  "sent_back": [
   33427,
