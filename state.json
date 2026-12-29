@@ -1,39 +1,69 @@
 {
  "batches": [
   {
-   "id": "msgbatch_01LByrDcn6i1UQihCs746k7r",
+   "id": "msgbatch_013qGFNd7op8kZ7K1ddEPm15",
    "items": {
-    "s33498t0": {
+    "s33507t0": {
      "row": {
-      "id": 33498,
-      "sheet": "CS33498",
+      "id": 33507,
+      "sheet": "CS33507",
       "status": "Not Checked",
-      "paper_file_id": 10329,
-      "paper_title": "AUDIT MTP 2",
+      "paper_file_id": 9477,
+      "paper_title": "AUDIT FULL COURSE TEST 1",
       "marks": 100.0,
-      "student": "Mahek Shaikh",
+      "student": "Vivek Kumar",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-29",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33508t0": {
+     "row": {
+      "id": 33508,
+      "sheet": "CS33508",
+      "status": "Not Checked",
+      "paper_file_id": 9669,
+      "paper_title": "ADV ACC MTP 1",
+      "marks": 100.0,
+      "student": "Mayur Vaggu",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-29",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33509t0": {
+     "row": {
+      "id": 33509,
+      "sheet": "CS33509",
+      "status": "Not Checked",
+      "paper_file_id": 10229,
+      "paper_title": "FMSM MTP 1",
+      "marks": 100.0,
+      "student": "Pragun Agarwal",
       "batch": "CA INTER  MTP BATCH JAN 2027",
       "deadline": "2026-12-29",
       "earned": null
      },
      "tries": 0
     },
-    "s33499t0": {
+    "s33510t0": {
      "row": {
-      "id": 33499,
-      "sheet": "CS33499",
+      "id": 33510,
+      "sheet": "CS33510",
       "status": "Not Checked",
-      "paper_file_id": 9675,
-      "paper_title": "ADV ACC MTP 1",
+      "paper_file_id": 10330,
+      "paper_title": "AUDIT MTP 2",
       "marks": 100.0,
-      "student": "Raman Preet Kaur",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "student": "Riddhi Mehta",
+      "batch": "CA INTER  MTP BATCH JAN 2027",
       "deadline": "2026-12-29",
       "earned": null
      },
      "tries": 0
     },
-    "s33500t0": {
+    "s33500t1": {
      "row": {
       "id": 33500,
       "sheet": "CS33500",
@@ -46,100 +76,11 @@
       "deadline": "2026-12-29",
       "earned": null
      },
-     "tries": 0
-    },
-    "s33501t0": {
-     "row": {
-      "id": 33501,
-      "sheet": "CS33501",
-      "status": "Not Checked",
-      "paper_file_id": 9721,
-      "paper_title": "TAX MTP 1",
-      "marks": 100.0,
-      "student": "Raman Preet Kaur",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33502t0": {
-     "row": {
-      "id": 33502,
-      "sheet": "CS33502",
-      "status": "Not Checked",
-      "paper_file_id": 10266,
-      "paper_title": "ADV ACC MTP 2",
-      "marks": 100.0,
-      "student": "Aayush Shiraswal",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33503t0": {
-     "row": {
-      "id": 33503,
-      "sheet": "CS33503",
-      "status": "Not Checked",
-      "paper_file_id": 9681,
-      "paper_title": "LAW MTP 1",
-      "marks": 100.0,
-      "student": "Ruchi Maurya",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33504t0": {
-     "row": {
-      "id": 33504,
-      "sheet": "CS33504",
-      "status": "Not Checked",
-      "paper_file_id": 9425,
-      "paper_title": "ACC HALF-COURSE TEST 2",
-      "marks": 70.0,
-      "student": "K. Raginee Rao",
-      "batch": "CA FND REPEATERS BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33505t0": {
-     "row": {
-      "id": 33505,
-      "sheet": "CS33505",
-      "status": "Not Checked",
-      "paper_file_id": 8732,
-      "paper_title": "TAX TEST 1",
-      "marks": 40.0,
-      "student": "Satyam Pandey",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33506t0": {
-     "row": {
-      "id": 33506,
-      "sheet": "CS33506",
-      "status": "Not Checked",
-      "paper_file_id": 10365,
-      "paper_title": "COST FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "NAVYA SOOD",
-      "batch": "CA INTER FREE MOCK FOR JAN 2027",
-      "deadline": "2026-12-29",
-      "earned": null
-     },
-     "tries": 0
+     "tries": 1,
+     "odd": true
     }
    },
-   "sent": "2026-12-29T10:11"
+   "sent": "2026-12-29T15:43"
   }
  ],
  "done": [
@@ -563,7 +504,15 @@
   33489,
   33494,
   33496,
-  33497
+  33497,
+  33498,
+  33499,
+  33501,
+  33502,
+  33503,
+  33504,
+  33505,
+  33506
  ],
  "sent_back": [
   33427,
