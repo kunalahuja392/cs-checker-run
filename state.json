@@ -1,5 +1,57 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_01Rq7vP6a2ajfixW79zmVyHh",
+   "items": {
+    "s33520t0": {
+     "row": {
+      "id": 33520,
+      "sheet": "CS33520",
+      "status": "Not Checked",
+      "paper_file_id": 9479,
+      "paper_title": "FM-SM FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "AMAR PRAJAPATI",
+      "batch": "CA INTER REPEATERS BATCH",
+      "deadline": "2026-12-30",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33521t0": {
+     "row": {
+      "id": 33521,
+      "sheet": "CS33521",
+      "status": "Not Checked",
+      "paper_file_id": 10286,
+      "paper_title": "LAW MTP 2",
+      "marks": 100.0,
+      "student": "Dhanashri Tambave",
+      "batch": "CA INTER SUCCESS BATCH",
+      "deadline": "2026-12-30",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33522t0": {
+     "row": {
+      "id": 33522,
+      "sheet": "CS33522",
+      "status": "Not Checked",
+      "paper_file_id": 9922,
+      "paper_title": "TAX TEST 5 Chapter 3 : Heads Of Income ( UNIT 3 )",
+      "marks": 30.0,
+      "student": "Deep Narayan Mishra",
+      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
+      "deadline": "2026-12-30",
+      "earned": null
+     },
+     "tries": 0
+    }
+   },
+   "sent": "2026-12-29T21:58"
+  }
+ ],
  "done": [
   32859,
   32844,
