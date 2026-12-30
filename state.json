@@ -1,87 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_01JJsiFHjLCNHksjMkdGs2GK",
-   "items": {
-    "s33541t0": {
-     "row": {
-      "id": 33541,
-      "sheet": "CS33541",
-      "status": "Not Checked",
-      "paper_file_id": 8561,
-      "paper_title": "ADV ACC FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Manisha Kumari",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2026-12-30",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33542t0": {
-     "row": {
-      "id": 33542,
-      "sheet": "CS33542",
-      "status": "Not Checked",
-      "paper_file_id": 9488,
-      "paper_title": "FM-SM HALF COURSE TEST 2",
-      "marks": 70.0,
-      "student": "Shaveta Rai",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-30",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33543t0": {
-     "row": {
-      "id": 33543,
-      "sheet": "CS33543",
-      "status": "Not Checked",
-      "paper_file_id": 10267,
-      "paper_title": "ADV ACC MTP 2",
-      "marks": 100.0,
-      "student": "Prince Xavier",
-      "batch": "CA INTER  MTP BATCH JAN 2027",
-      "deadline": "2026-12-30",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33534t0": {
-     "row": {
-      "id": 33534,
-      "sheet": "CS33534",
-      "status": "Not Checked",
-      "paper_file_id": 9484,
-      "paper_title": "AUDIT HALF COURSE TEST 2",
-      "marks": 70.0,
-      "student": "SIYA .",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-30",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33535t0": {
-     "row": {
-      "id": 33535,
-      "sheet": "CS33535",
-      "status": "Not Checked",
-      "paper_file_id": 10228,
-      "paper_title": "AUDIT MTP 1",
-      "marks": 100.0,
-      "student": "Sparsh Chouhan",
-      "batch": "CA INTER  MTP BATCH JAN 2027",
-      "deadline": "2026-12-30",
-      "earned": null
-     },
-     "tries": 0
-    }
-   },
-   "sent": "2026-12-30T15:19"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -537,7 +455,12 @@
   33537,
   33538,
   33539,
-  33540
+  33540,
+  33541,
+  33542,
+  33543,
+  33534,
+  33535
  ],
  "sent_back": [
   33427,
