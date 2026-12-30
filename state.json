@@ -1,28 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_017ZB9Lb6hWNEDjbEjusLsNn",
-   "items": {
-    "s33520t1": {
-     "row": {
-      "id": 33520,
-      "sheet": "CS33520",
-      "status": "Not Checked",
-      "paper_file_id": 9479,
-      "paper_title": "FM-SM FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "AMAR PRAJAPATI",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-30",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": false
-    }
-   },
-   "sent": "2026-12-29T22:16"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -467,7 +444,8 @@
   33515,
   33516,
   33521,
-  33522
+  33522,
+  33520
  ],
  "sent_back": [
   33427,
