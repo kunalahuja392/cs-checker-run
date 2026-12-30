@@ -1,5 +1,57 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_01QsiXyqnkMUZCNn3rDHF36L",
+   "items": {
+    "s33530t0": {
+     "row": {
+      "id": 33530,
+      "sheet": "CS33530",
+      "status": "Not Checked",
+      "paper_file_id": 9810,
+      "paper_title": "ADV ACC HALF-COURSE TEST 1",
+      "marks": 70.0,
+      "student": "Shivachandan Naik",
+      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
+      "deadline": "2026-12-30",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33531t0": {
+     "row": {
+      "id": 33531,
+      "sheet": "CS33531",
+      "status": "Not Checked",
+      "paper_file_id": 9396,
+      "paper_title": "ACC TEST 1",
+      "marks": 40.0,
+      "student": "Avik Ghosh",
+      "batch": "CA FND REPEATERS BATCH",
+      "deadline": "2026-12-30",
+      "earned": null
+     },
+     "tries": 0
+    },
+    "s33532t0": {
+     "row": {
+      "id": 33532,
+      "sheet": "CS33532",
+      "status": "Not Checked",
+      "paper_file_id": 8744,
+      "paper_title": "COST TEST 1",
+      "marks": 40.0,
+      "student": "Aarti Darji",
+      "batch": "CA INTER PRIME BATCH",
+      "deadline": "2026-12-30",
+      "earned": null
+     },
+     "tries": 0
+    }
+   },
+   "sent": "2026-12-30T09:31"
+  }
+ ],
  "done": [
   32859,
   32844,
