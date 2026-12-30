@@ -1,28 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_01VL97iCnSmdcwGhmkahawje",
-   "items": {
-    "s33528t1": {
-     "row": {
-      "id": 33528,
-      "sheet": "CS33528",
-      "status": "Not Checked",
-      "paper_file_id": 10275,
-      "paper_title": "ACC MTP 1",
-      "marks": 100.0,
-      "student": "Mansi Rani",
-      "batch": "CA FND BOOSTER BATCH",
-      "deadline": "2026-12-30",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": false
-    }
-   },
-   "sent": "2026-12-30T06:45"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -468,7 +445,8 @@
   33516,
   33521,
   33522,
-  33520
+  33520,
+  33528
  ],
  "sent_back": [
   33427,
