@@ -1,84 +1,9 @@
 {
  "batches": [
   {
-   "id": "msgbatch_01HuMGKtkRMuor5CDLsETmcy",
+   "id": "msgbatch_01YXLaPJAaujuXoXw2ci9jVk",
    "items": {
-    "s33555t0": {
-     "row": {
-      "id": 33555,
-      "sheet": "CS33555",
-      "status": "Not Checked",
-      "paper_file_id": 10373,
-      "paper_title": "ACC FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Kapil Soni",
-      "batch": "CA FOUNDATION FREE MOCK FOR JAN 2027",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33556t0": {
-     "row": {
-      "id": 33556,
-      "sheet": "CS33556",
-      "status": "Not Checked",
-      "paper_file_id": 9484,
-      "paper_title": "AUDIT HALF COURSE TEST 2",
-      "marks": 70.0,
-      "student": "Manisha Choudhary",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33557t0": {
-     "row": {
-      "id": 33557,
-      "sheet": "CS33557",
-      "status": "Not Checked",
-      "paper_file_id": 10275,
-      "paper_title": "ACC MTP 1",
-      "marks": 100.0,
-      "student": "Kanak Maskara",
-      "batch": "CA FND BOOSTER BATCH",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33558t0": {
-     "row": {
-      "id": 33558,
-      "sheet": "CS33558",
-      "status": "Not Checked",
-      "paper_file_id": 9402,
-      "paper_title": "ACC FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "K. Raginee Rao",
-      "batch": "CA FND REPEATERS BATCH",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33559t0": {
-     "row": {
-      "id": 33559,
-      "sheet": "CS33559",
-      "status": "Not Checked",
-      "paper_file_id": 9714,
-      "paper_title": "COST MTP 1",
-      "marks": 100.0,
-      "student": "SHUBHAM JHA",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33560t0": {
+    "s33560t1": {
      "row": {
       "id": 33560,
       "sheet": "CS33560",
@@ -91,9 +16,10 @@
       "deadline": "2026-12-31",
       "earned": null
      },
-     "tries": 0
+     "tries": 1,
+     "odd": false
     },
-    "s33561t0": {
+    "s33561t1": {
      "row": {
       "id": 33561,
       "sheet": "CS33561",
@@ -106,24 +32,10 @@
       "deadline": "2026-12-31",
       "earned": null
      },
-     "tries": 0
+     "tries": 1,
+     "odd": true
     },
-    "s33562t0": {
-     "row": {
-      "id": 33562,
-      "sheet": "CS33562",
-      "status": "Not Checked",
-      "paper_file_id": 10266,
-      "paper_title": "ADV ACC MTP 2",
-      "marks": 100.0,
-      "student": "VAISHNAVI E",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33563t0": {
+    "s33563t1": {
      "row": {
       "id": 33563,
       "sheet": "CS33563",
@@ -136,40 +48,11 @@
       "deadline": "2026-12-31",
       "earned": null
      },
-     "tries": 0
-    },
-    "s33564t0": {
-     "row": {
-      "id": 33564,
-      "sheet": "CS33564",
-      "status": "Not Checked",
-      "paper_file_id": 10362,
-      "paper_title": "ADV ACC FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Vaishnavi Thete",
-      "batch": "CA INTER FREE MOCK FOR JAN 2027",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33565t0": {
-     "row": {
-      "id": 33565,
-      "sheet": "CS33565",
-      "status": "Not Checked",
-      "paper_file_id": 10266,
-      "paper_title": "ADV ACC MTP 2",
-      "marks": 100.0,
-      "student": "Vanya Gupta",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
+     "tries": 1,
+     "odd": false
     }
    },
-   "sent": "2026-12-31T14:55"
+   "sent": "2026-12-31T15:17"
   }
  ],
  "done": [
@@ -648,7 +531,15 @@
   33545,
   33549,
   33553,
-  33554
+  33554,
+  33555,
+  33556,
+  33557,
+  33558,
+  33559,
+  33562,
+  33564,
+  33565
  ],
  "sent_back": [
   33427,
