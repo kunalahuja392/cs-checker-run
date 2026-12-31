@@ -108,3 +108,15 @@ elif sys.argv[1] == "post":
         ok = r["text"][:60] in " ".join(re.sub(r"<[^>]+>", " ", after).replace("&#039;", "'").replace("&amp;", "&").split())
         (HERE / "work" / f"reply_{n}.html").write_text(res.text[-5000:])
         print(n, "HTTP", res.status_code, "status", cur_status(after), "POSTED" if ok else "NOT FOUND ON PAGE AFTER POST")
+elif sys.argv[1] == "reupload":       # reupload <json in private bundle>: [{"id": sheet id, "file": pdf, "score": n, "feedback": text}] - corrected sheets Kunal approved
+    for r in json.loads((HERE / sys.argv[2]).read_text()):
+        sid = int(r["id"])
+        row = next((x for x in p.my_checkings() if int(x["id"]) == sid), None)
+        print("BEFORE", sid, row and row.get("status"))
+        page = p._get(f"/admin/checker/upload/solutions/{sid}").text
+        if 'paper_transaction_id' not in page:
+            (HERE / "work" / f"upload_{sid}.html").write_text(page[-8000:])
+            print(sid, "NO UPLOAD FORM - portal does not allow re-upload of this sheet; page saved"); continue
+        ok = p.upload(sid, str(HERE / r["file"]), r["score"], r["feedback"])
+        row = next((x for x in p.my_checkings() if int(x["id"]) == sid), None)
+        print(sid, "UPLOADED" if ok else "UPLOAD NOT CONFIRMED", "status", row and row.get("status"), "score", row and row.get("score"))
