@@ -1,5 +1,60 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_0197w4st1Rw76aRfi5F11SpP",
+   "items": {
+    "s33544t1": {
+     "row": {
+      "id": 33544,
+      "sheet": "CS33544",
+      "status": "Not Checked",
+      "paper_file_id": 9402,
+      "paper_title": "ACC FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "MD FAIZAN ASAD",
+      "batch": "CA FND REPEATERS BATCH",
+      "deadline": "2026-12-31",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    },
+    "s33545t1": {
+     "row": {
+      "id": 33545,
+      "sheet": "CS33545",
+      "status": "Not Checked",
+      "paper_file_id": 10269,
+      "paper_title": "ADV ACC MTP 2",
+      "marks": 100.0,
+      "student": "Sanyukta Bhavsar",
+      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "deadline": "2026-12-31",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    },
+    "s33549t1": {
+     "row": {
+      "id": 33549,
+      "sheet": "CS33549",
+      "status": "Not Checked",
+      "paper_file_id": 10269,
+      "paper_title": "ADV ACC MTP 2",
+      "marks": 100.0,
+      "student": "Raman Preet Kaur",
+      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "deadline": "2026-12-31",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    }
+   },
+   "sent": "2026-12-31T06:59"
+  }
+ ],
  "done": [
   32859,
   32844,
@@ -460,7 +515,18 @@
   33542,
   33543,
   33534,
-  33535
+  33535,
+  33546,
+  33547,
+  33548,
+  33550,
+  33551,
+  33552,
+  33519,
+  33523,
+  33524,
+  33525,
+  33526
  ],
  "sent_back": [
   33427,
