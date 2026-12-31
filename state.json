@@ -1,43 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_01KRVzBBhV1FixqJpnrAMbYf",
-   "items": {
-    "s33560t0": {
-     "row": {
-      "id": 33560,
-      "sheet": "CS33560",
-      "status": "Not Checked",
-      "paper_file_id": 8608,
-      "paper_title": "FM-SM FULL COURSE TEST 2",
-      "marks": 100.0,
-      "student": "SHRUTI VANJARE",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33566t1": {
-     "row": {
-      "id": 33566,
-      "sheet": "CS33566",
-      "status": "Not Checked",
-      "paper_file_id": 10130,
-      "paper_title": "COST RTP",
-      "marks": 100.0,
-      "student": "Bhavya Bhola",
-      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
-      "deadline": "2026-12-31",
-      "earned": null
-     },
-     "tries": 1,
-     "odd": false
-    }
-   },
-   "sent": "2026-12-31T17:08"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -524,7 +486,9 @@
   33564,
   33565,
   33561,
-  33563
+  33563,
+  33566,
+  33560
  ],
  "sent_back": [
   33427,
