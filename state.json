@@ -1,5 +1,108 @@
 {
- "batches": [],
+ "batches": [
+  {
+   "id": "msgbatch_018dHLmqKMk8ywSq5rMdm6fL",
+   "items": {
+    "s33574t1": {
+     "row": {
+      "id": 33574,
+      "sheet": "CS33574",
+      "status": "Not Checked",
+      "paper_file_id": 8355,
+      "paper_title": "ACC FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "Janki Movaliya",
+      "batch": "CA FND SUCCESS BATCH",
+      "deadline": "2027-01-01",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": true
+    },
+    "s33584t1": {
+     "row": {
+      "id": 33584,
+      "sheet": "CS33584",
+      "status": "Not Checked",
+      "paper_file_id": 10366,
+      "paper_title": "FM-SM FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "Riddhi Bind",
+      "batch": "CA INTER FREE MOCK FOR JAN 2027",
+      "deadline": "2027-01-01",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    },
+    "s33587t1": {
+     "row": {
+      "id": 33587,
+      "sheet": "CS33587",
+      "status": "Not Checked",
+      "paper_file_id": 10373,
+      "paper_title": "ACC FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "Janhvi Gupta",
+      "batch": "CA FOUNDATION FREE MOCK FOR JAN 2027",
+      "deadline": "2027-01-01",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": true
+    },
+    "s33594t1": {
+     "row": {
+      "id": 33594,
+      "sheet": "CS33594",
+      "status": "Not Checked",
+      "paper_file_id": 10269,
+      "paper_title": "ADV ACC MTP 2",
+      "marks": 100.0,
+      "student": "Darshana Chougule",
+      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "deadline": "2027-01-01",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    },
+    "s33601t1": {
+     "row": {
+      "id": 33601,
+      "sheet": "CS33601",
+      "status": "Not Checked",
+      "paper_file_id": 9701,
+      "paper_title": "TAX HALF-COURSE TEST 2",
+      "marks": 70.0,
+      "student": "Darshana Chougule",
+      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "deadline": "2027-01-01",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": true
+    },
+    "s33604t1": {
+     "row": {
+      "id": 33604,
+      "sheet": "CS33604",
+      "status": "Not Checked",
+      "paper_file_id": 9696,
+      "paper_title": "TAX FULL COURSE TEST 1",
+      "marks": 100.0,
+      "student": "Darshana Chougule",
+      "batch": "CA INTER BOOSTER BATCH JAN 2027",
+      "deadline": "2027-01-01",
+      "earned": null
+     },
+     "tries": 1,
+     "odd": false
+    }
+   },
+   "sent": "2027-01-01T15:48"
+  }
+ ],
  "done": [
   32859,
   32844,
@@ -488,7 +591,39 @@
   33561,
   33563,
   33566,
-  33560
+  33560,
+  33567,
+  33568,
+  33569,
+  33570,
+  33571,
+  33572,
+  33573,
+  33575,
+  33576,
+  33577,
+  33578,
+  33579,
+  33580,
+  33581,
+  33582,
+  33583,
+  33585,
+  33586,
+  33588,
+  33589,
+  33590,
+  33591,
+  33592,
+  33593,
+  33595,
+  33596,
+  33597,
+  33598,
+  33599,
+  33600,
+  33602,
+  33603
  ],
  "sent_back": [
   33427,
