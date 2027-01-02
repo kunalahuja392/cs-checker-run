@@ -1,237 +1,5 @@
 {
- "batches": [
-  {
-   "id": "msgbatch_01VMKkMPuYcRqBxbnX6K9ScV",
-   "items": {
-    "s33613t0": {
-     "row": {
-      "id": 33613,
-      "sheet": "CS33613",
-      "status": "Not Checked",
-      "paper_file_id": 10347,
-      "paper_title": "FMSM MTP 2",
-      "marks": 100.0,
-      "student": "Sheikh Aslaf",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33614t0": {
-     "row": {
-      "id": 33614,
-      "sheet": "CS33614",
-      "status": "Not Checked",
-      "paper_file_id": 8758,
-      "paper_title": "FM-SM TEST 3",
-      "marks": 40.0,
-      "student": "Aarti Darji",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33615t0": {
-     "row": {
-      "id": 33615,
-      "sheet": "CS33615",
-      "status": "Not Checked",
-      "paper_file_id": 10241,
-      "paper_title": "FMSM MTP 1",
-      "marks": 100.0,
-      "student": "Aditya Gupta",
-      "batch": "CA INTER BOOSTER BATCH JAN 2027",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33616t0": {
-     "row": {
-      "id": 33616,
-      "sheet": "CS33616",
-      "status": "Not Checked",
-      "paper_file_id": 9400,
-      "paper_title": "ACC TEST 5",
-      "marks": 40.0,
-      "student": "M.A. Bijayalaxmi",
-      "batch": "CA FND REPEATERS BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33617t0": {
-     "row": {
-      "id": 33617,
-      "sheet": "CS33617",
-      "status": "Not Checked",
-      "paper_file_id": 10237,
-      "paper_title": "FMSM MTP 1",
-      "marks": 100.0,
-      "student": "Vanshika Arora",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33618t0": {
-     "row": {
-      "id": 33618,
-      "sheet": "CS33618",
-      "status": "Not Checked",
-      "paper_file_id": 10362,
-      "paper_title": "ADV ACC FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Anmol Bhatia",
-      "batch": "CA INTER FREE MOCK FOR JAN 2027",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33619t0": {
-     "row": {
-      "id": 33619,
-      "sheet": "CS33619",
-      "status": "Not Checked",
-      "paper_file_id": 10371,
-      "paper_title": "COST FULL COURSE TEST 1",
-      "marks": 100.0,
-      "student": "Advait Anand",
-      "batch": "CA INTER FREE MOCK FOR JAN 2027",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33620t0": {
-     "row": {
-      "id": 33620,
-      "sheet": "CS33620",
-      "status": "Not Checked",
-      "paper_file_id": 9817,
-      "paper_title": "AUDIT TEST 2 :- Audit Strategy, Audit Planning and Audit Programme",
-      "marks": 30.0,
-      "student": "Neha Singh",
-      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33621t0": {
-     "row": {
-      "id": 33621,
-      "sheet": "CS33621",
-      "status": "Not Checked",
-      "paper_file_id": 9826,
-      "paper_title": "AUDIT TEST 11 :-  Ethics and Terms of Audit Engagements",
-      "marks": 30.0,
-      "student": "Neha Singh",
-      "batch": "CA INTER ULTIMATE TEST BATCH JAN 2027",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33622t0": {
-     "row": {
-      "id": 33622,
-      "sheet": "CS33622",
-      "status": "Not Checked",
-      "paper_file_id": 10353,
-      "paper_title": "ACC MTP 2",
-      "marks": 100.0,
-      "student": "Mansi Rani",
-      "batch": "CA FND BOOSTER BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33623t0": {
-     "row": {
-      "id": 33623,
-      "sheet": "CS33623",
-      "status": "Not Checked",
-      "paper_file_id": 9401,
-      "paper_title": "ACC TEST 6",
-      "marks": 40.0,
-      "student": "M.A. Bijayalaxmi",
-      "batch": "CA FND REPEATERS BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33624t0": {
-     "row": {
-      "id": 33624,
-      "sheet": "CS33624",
-      "status": "Not Checked",
-      "paper_file_id": 9487,
-      "paper_title": "FM-SM HALF COURSE TEST 1",
-      "marks": 70.0,
-      "student": "Omkar Dhakane",
-      "batch": "CA INTER REPEATERS BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33625t0": {
-     "row": {
-      "id": 33625,
-      "sheet": "CS33625",
-      "status": "Not Checked",
-      "paper_file_id": 8744,
-      "paper_title": "COST TEST 1",
-      "marks": 40.0,
-      "student": "Tejash Pandey",
-      "batch": "CA INTER PRIME BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33626t0": {
-     "row": {
-      "id": 33626,
-      "sheet": "CS33626",
-      "status": "Not Checked",
-      "paper_file_id": 10233,
-      "paper_title": "FMSM MTP 1",
-      "marks": 100.0,
-      "student": "Neha Garg",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    },
-    "s33627t0": {
-     "row": {
-      "id": 33627,
-      "sheet": "CS33627",
-      "status": "Not Checked",
-      "paper_file_id": 10341,
-      "paper_title": "FMSM MTP 2",
-      "marks": 100.0,
-      "student": "Neha Garg",
-      "batch": "CA INTER SUCCESS BATCH",
-      "deadline": "2027-01-02",
-      "earned": null
-     },
-     "tries": 0
-    }
-   },
-   "sent": "2027-01-02T06:40"
-  }
- ],
+ "batches": [],
  "done": [
   32859,
   32844,
@@ -767,7 +535,22 @@
   33610,
   33611,
   33612,
-  33628
+  33628,
+  33613,
+  33614,
+  33616,
+  33617,
+  33618,
+  33620,
+  33621,
+  33623,
+  33625,
+  33615,
+  33619,
+  33622,
+  33624,
+  33626,
+  33627
  ],
  "sent_back": [
   33427,
